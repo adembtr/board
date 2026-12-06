@@ -21,9 +21,9 @@ Author and copyright holder: Adem Batur. Please credit "Adem Batur".
 
 Paper: Yael Vinker, Tamar Rott Shaham, Kristine Zheng, Alex Zhao, Judith E Fan, Antonio Torralba, "SketchAgent: Language-Driven Sequential Sketch Generation", CVPR 2025, [arXiv:2411.17673](https://arxiv.org/abs/2411.17673).
 
-**Shown from their site or linked, not copied:**
+**SketchAgent gallery (CC BY-NC-SA 4.0) and linked sources:**
 
-- The SketchAgent project page gallery ([project page](https://sketch-agent.csail.mit.edu/)), © Vinker et al., MIT CSAIL + Stanford. The page says its website content is under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The README tables show 12 of these sketches (rows 02-05 and 07-14) unmodified, loaded from their official site; the files are not in this repository and are not covered by its CC BY 4.0 licence.
+- The SketchAgent project page gallery ([project page](https://sketch-agent.csail.mit.edu/)), © Vinker et al., MIT CSAIL + Stanford. The page says its website content is under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The README tables show 12 of these sketches (rows 02-05 and 07-14) as PNG copies in `images/sketchagent/theirs/` with ONE change: a white background was added (same 600 x 600 size). Those copies are under CC BY-NC-SA 4.0 (see `images/sketchagent/theirs/LICENSE-SketchAgent-gallery-CC-BY-NC-SA.md`), not under this repository's CC BY 4.0 licence.
 - The SketchAgent paper on arXiv, which lists the same [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) licence.
 
 ## Fonts that appear inside our images
