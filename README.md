@@ -7,9 +7,11 @@ By **Adem Batur**.
 [Türkçe README](README_TR.md)
 
 <p align="center">
-  <img src="images/gallery/parabola_buildup_live_tr.gif" width="600" alt="Five snapshots of the board drawing the graph of y = x² during a live lesson">
+  <img src="images/gallery/newton_lesson_en.gif" width="900" alt="The board draws an English lesson on Newton's second law: a box on a floor with force and acceleration arrows, then m = 2 kg, a = 3 m/s² and F = 2 × 3 = 6 N">
   <br>
-  <sub>Five snapshots from a live lesson on 6 December 2026. The request, in Turkish, asked for a live graph of y = x² and a short explanation. These are still frames, not a screen recording.</sub>
+  <sub>A whole English lesson on Newton's second law, recorded from the board on 6 December 2026 (Claude Sonnet 5.5). It is a replay of the saved lesson, so there is no wait for the model. Sped up 1.5×, no sound. On this board the letter F of "F = m × a" was not drawn.</sub>
+  <br>
+  <b><a href="https://adembtr.github.io/board/">▶ Watch the full lesson with voice</a></b>
 </p>
 
 **Status, December 2026:** a working prototype. It is not open to the public yet. This repository is a showcase: pictures, a comparison with related work, and the plan. The code and an open specification of the drawing format will be added later (see [Roadmap](#roadmap)).

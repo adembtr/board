@@ -7,9 +7,11 @@ Tahta, beyaz tahta başında ders anlatan bir yapay zekâ öğretmendir. Sesli a
 [English README](README.md)
 
 <p align="center">
-  <img src="images/gallery/parabola_buildup_live_tr.gif" width="600" alt="Canlı bir derste tahtanın y = x² grafiğini çizdiği beş anlık görüntü">
+  <img src="images/gallery/newton_lesson_en.gif" width="900" alt="Tahta Newton'un ikinci yasası üzerine İngilizce bir ders çiziyor: zeminde bir kutu, kuvvet ve ivme okları, ardından m = 2 kg, a = 3 m/s² ve F = 2 × 3 = 6 N">
   <br>
-  <sub>6 Aralık 2026'daki canlı bir dersten beş anlık görüntü. İstek: "y = x² fonksiyonunun canlı grafiğini çiz ve kısaca anlat." Bunlar durağan karelerdir, ekran kaydı değildir.</sub>
+  <sub>Newton'un ikinci yasası üzerine İngilizce bir dersin tamamı, 6 Aralık 2026'da tahtadan kaydedildi (Claude Sonnet 5.5). Kaydedilmiş dersin yeniden oynatılmasıdır; bu yüzden modeli beklemek yok. 1,5 kat hızlandırılmış, sessiz. Bu tahtada "F = m × a" formülünün F harfi çizilmedi.</sub>
+  <br>
+  <b><a href="https://adembtr.github.io/board/">▶ Dersin tamamını sesli izleyin</a></b>
 </p>
 
 **Durum, Aralık 2026:** çalışan bir prototip; henüz herkese açık değil. Bu depo bir vitrindir: resimler, ilgili çalışmalarla karşılaştırma ve plan. Kod ve çizim biçiminin açık belirtimi daha sonra eklenecek (bkz. [Yol haritası](#yol-haritası)).

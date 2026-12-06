@@ -12,6 +12,8 @@ Author and copyright holder: Adem Batur. Please credit "Adem Batur".
 | `images/gallery/triangle_angles_tr.png`, `sine_cosine_tangent_tr.png`, `pirate_ship.png`, `dragon.png`, `hagia_sophia.png` | Screenshots of our board app, 5 December 2026, cropped to the board and resized. |
 | `images/gallery/person_live.png`, `parabola_live_tr.png`, `functions_live_en.png` | Screenshots of our board app from a live rehearsal, 6 December 2026, cropped to the board and resized. |
 | `images/gallery/parabola_buildup_live_tr.gif` | Five existing snapshots from the same 6 December 2026 rehearsal, cropped and joined into a GIF. |
+| `images/gallery/newton_lesson_en.gif` | Screen recording of our board app replaying an English lesson on Newton's second law, 6 December 2026, cropped to the board and the app's caption strip, sped up 1.5×, no sound. Stretches where the recording computer stalled the browser were cut out. |
+| `docs/lesson_en.mp4`, `docs/lesson_en_poster.jpg` | The same lesson at normal speed with its voice, cut the same way; the poster is its last frame. Shown on the project page (GitHub Pages). |
 
 ## Third-party images
 
@@ -31,7 +33,11 @@ Paper: Yael Vinker, Tamar Rott Shaham, Kristine Zheng, Alex Zhao, Judith E Fan, 
 | Font | Where | Licence |
 |---|---|---|
 | Relief SingleLine | The handwriting on our boards (titles, labels, formulas). A few symbols may come from the board's own built-in pen hand, which is our own work. | SIL Open Font License 1.1. Copyright 2022 The Relief SingleLine Project Authors. [github.com/isdat-type/Relief-SingleLine](https://github.com/isdat-type/Relief-SingleLine) |
-| DejaVu Sans | The small axis numbers on the y = x² board and GIF (the board app's default font). | Bitstream Vera licence with DejaVu changes in the public domain. [dejavu-fonts.github.io/License.html](https://dejavu-fonts.github.io/License.html) |
+| DejaVu Sans | The small axis numbers on the y = x² board and GIF, and the caption strip in the Newton lesson GIF and video (the board app's default font). | Bitstream Vera licence with DejaVu changes in the public domain. [dejavu-fonts.github.io/License.html](https://dejavu-fonts.github.io/License.html) |
+
+## Voice in the video
+
+The voice in `docs/lesson_en.mp4` is synthetic. The board app makes it offline with the Supertonic 3 text-to-speech model by Supertone Inc., which is released under the [BigScience Open RAIL-M licence](https://huggingface.co/Supertone/supertonic-3). The video has no music.
 
 ## Commercial products
 
