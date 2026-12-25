@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tahta</title>
+<meta name="description" content="An AI teacher that explains out loud and draws on the board at the same time.">
+<style>
+  :root { color-scheme: light dark; --bg: #f6f5f1; --ink: #1d2230; --soft: #646a78; --line: #dedbd2; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #15171c; --ink: #eceef3; --soft: #a0a6b4; --line: #2b2f39; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 1120px; margin: 0 auto; padding: 56px 20px 48px; }
+  h1 { font-size: 2.6rem; line-height: 1.1; margin: 0 0 10px; letter-spacing: -0.02em; }
+  .lead { font-size: 1.25rem; margin: 0 0 6px; max-width: 34em; }
+  .by, footer, figcaption { color: var(--soft); }
+  .by { margin: 0 0 34px; }
+  .boards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 22px; }
+  figure { margin: 0; }
+  img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 12px; }
+  figcaption { padding: 8px 4px 0; font-size: 0.95rem; }
+  footer { margin-top: 38px; font-size: 0.95rem; }
+  footer p { margin: 0 0 4px; }
+  @media (max-width: 700px) { .boards { grid-template-columns: 1fr; } main { padding-top: 34px; } h1 { font-size: 2.1rem; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Tahta</h1>
+  <p class="lead">An AI teacher that explains out loud and draws on the board at the same time.</p>
+  <p class="by">By Adem Batur</p>
+  <div class="boards">
+    <figure><img src="img/water_cycle.jpg" width="1500" height="938" alt="The water cycle, drawn on the board"><figcaption>The water cycle</figcaption></figure>
+    <figure><img src="img/quantum_tunnelling.jpg" width="1600" height="1000" alt="Quantum tunnelling, drawn on the board"><figcaption>Quantum tunnelling</figcaption></figure>
+    <figure><img src="img/maxwell_equations.jpg" width="1600" height="1000" alt="Maxwell's equations and an electromagnetic wave, drawn on the board"><figcaption>Maxwell's equations</figcaption></figure>
+    <figure><img src="img/stokes_gauss.jpg" width="1600" height="1000" alt="The theorems of Stokes and Gauss, drawn on the board"><figcaption>The theorems of Stokes and Gauss</figcaption></figure>
+  </div>
+  <footer>
+    <p>These four boards are in Turkish. Tahta also teaches in English.</p>
+    <p>A working prototype, in development. © 2026 Adem Batur. All rights reserved.</p>
+  </footer>
+</main>
+</body>
+</html>
