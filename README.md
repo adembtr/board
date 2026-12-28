@@ -231,6 +231,39 @@ A selection that keeps the misses. The [paper](docs/Adem_Batur_Tahta_Paper.pdf) 
 
 **Going inside.** Two blind judges looked at all 36 levels of the six journeys. Both would show 31 of them. Of 273 spoken sentences they call only 3 and 4 false; but on more than half of the levels they found something false in the drawing, and it becomes worse with depth. The model can say how a thing is built more reliably than it can place its parts.
 
+## Since the paper
+
+The paper describes the state of 25 December 2026. This is new since then (28 December).
+
+<p align="center"><a href="docs/img/long_lesson.jpg"><img src="docs/img/long_lesson.jpg" width="860" alt="Fifteen moments of one long lesson, from the double slit to the spectrum of hydrogen"></a></p>
+
+<p align="center"><sub>“From Schrödinger’s equation to the hydrogen atom”: one lesson of 29 minutes on one board, in Turkish. The numbers are the minutes at which the pictures were taken; the last one is the road map of the lesson, with every stop behind it.</sub></p>
+
+- **A whole lesson.** One subject can fill half an hour: with a road map, stops, and questions of the learner in between.
+- **More than one pen.** Up to six pens work at once where a picture allows it, on paper or on a green, blue or black school board. Writing still comes only out of a pen.
+- **Journeys.** Prepared scenes can be entered and stopped, from the seasons and the Moon to the motor of a cell and the inside of a proton.
+- **More alphabets.** There are now 25 styles of writing, and Arabic, Hindi and Chinese each have several hands of their own.
+- **On a tablet.** The board runs as an app on Android tablets. Its ear and its voice work on the device; only the teacher itself is reached over the internet.
+- **Questions out of a document.** A PDF is laid on the board, and “let’s solve question 3” finds the question without asking a model: the right place for 97 % of 189 questions in 14 unseen papers.
+- **Looking things up.** Asked about current facts, the teacher reads web pages and names its source: 32 of 40 unseen questions were answered rightly, and no address was invented. Our goal was 38, so this one is missed.
+- **In work now:** the drawing itself moves while its sentence is spoken, so that an idea is seen as it happens.
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="docs/img/six_pens_heart.jpg"><img src="docs/img/six_pens_heart.jpg" width="280" alt="Six pens draw one heart"></a><br><sub>Six pens draw one heart</sub></td>
+    <td align="center" valign="top"><a href="docs/img/four_pens_chalk.jpg"><img src="docs/img/four_pens_chalk.jpg" width="280" alt="Four pens fill a table, in chalk"></a><br><sub>Four pens fill a table, in chalk</sub></td>
+    <td align="center" valign="top"><a href="docs/img/water_four_languages.jpg"><img src="docs/img/water_four_languages.jpg" width="280" alt="“Water in four languages”, in the tablet app"></a><br><sub>“Water in four languages”, in the tablet app</sub></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" valign="top"><a href="docs/img/journey_seasons.jpg"><img src="docs/img/journey_seasons.jpg" width="280" alt="Journey: the seasons"></a><br><sub>Journey: the seasons</sub></td>
+    <td align="center" valign="top"><a href="docs/img/journey_cell.jpg"><img src="docs/img/journey_cell.jpg" width="280" alt="Journey: the motor of a cell"></a><br><sub>Journey: the motor of a cell</sub></td>
+    <td align="center" valign="top"><a href="docs/img/journey_proton.jpg"><img src="docs/img/journey_proton.jpg" width="280" alt="Journey: inside a proton"></a><br><sub>Journey: inside a proton</sub></td>
+  </tr>
+</table>
+
 ## What does not work yet
 
 - **No human learner has been measured.** Every judgement of quality above comes from language models. A board that judges like is not yet a board that teaches.
