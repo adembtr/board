@@ -328,6 +328,6 @@ These parts exist as well. The paper leaves them out, and most of them have not 
 
 ## Pictures and rights
 
-All boards were drawn by Quandot. The idea, the requirements and the decisions are the author’s; much of the program code and the tests were made with the help of AI assistants. An earlier version of the application was written together with a friend, whom the author thanks. Handwriting: *Errorless learning* ([doi.org/10.5061/dryad.h9w0vt4mr](https://doi.org/10.5061/dryad.h9w0vt4mr), CC0) and *SAQR* ([zenodo.org/records/21800019](https://zenodo.org/records/21800019), CC BY 4.0, strokes traced by us from the scanned lines). The heart was built from models of the *Human Reference Atlas* (HuBMAP, CC BY 4.0). No data of learners were collected.
+All boards were drawn by Quandot. The idea, the requirements and the decisions are the author’s; much of the program code and the tests were made with the help of AI assistants. Handwriting: *Errorless learning* ([doi.org/10.5061/dryad.h9w0vt4mr](https://doi.org/10.5061/dryad.h9w0vt4mr), CC0) and *SAQR* ([zenodo.org/records/21800019](https://zenodo.org/records/21800019), CC BY 4.0, strokes traced by us from the scanned lines). The heart was built from models of the *Human Reference Atlas* (HuBMAP, CC BY 4.0). No data of learners were collected.
 
 The project is not open source. © 2026 Adem Batur. All rights reserved.
