@@ -1,20 +1,20 @@
-# Quandot
+# Naran
 
 **An AI teacher that draws while it explains.**
 
 Adem Batur · Department of Computer Engineering, Sakarya University, Türkiye · [adembtr.github.io](https://adembtr.github.io)
 
-**[Watch the film (5 minutes)](https://adembtr.github.io/board/#film)** · **[Read the paper (PDF, 26 pages)](docs/Adem_Batur_Quandot_Paper.pdf)** · **[See the slides (PDF)](docs/Quandot_Slides.pdf)** · **[See this as a page](https://adembtr.github.io/board/)**
+**[Watch the film (5 minutes)](https://adembtr.github.io/board/#film)** · **[Read the paper (PDF, 27 pages)](docs/Adem_Batur_Naran_Paper.pdf)** · **[See the slides (PDF)](docs/Naran_Slides.pdf)** · **[See this as a page](https://adembtr.github.io/board/)**
 
-<p align="center"><a href="https://adembtr.github.io/board/#film"><img src="docs/img/film_poster.jpg" width="640" alt="Quandot, the AI teacher that draws while it explains: watch the film"></a></p>
+<p align="center"><a href="https://adembtr.github.io/board/#film"><img src="docs/img/film_poster.jpg" width="640" alt="Naran, the AI teacher that draws while it explains: watch the film"></a></p>
 
-<p align="center"><sub>Quandot in five minutes, on one board, with sound. A professor, a student before an exam, a child and an adult who left school early ask; Quandot explains. The lessons are shortened and redrawn for the film; the three tablets in it show real screen recordings, played faster. The learners are simulated and the voices are synthetic. The film and the <a href="docs/Quandot_Slides.pdf">slides</a> were made for the Hong Kong AI Agent Challenge 2026.</sub></p>
+<p align="center"><sub>Naran in five minutes, on one board, with sound. A professor, a student before an exam, a child and an adult who left school early ask; Naran explains. The lessons are shortened and redrawn for the film; the three tablets in it show real screen recordings, played faster. The learners are simulated and the voices are synthetic. The film and the <a href="docs/Naran_Slides.pdf">slides</a> were made for the Hong Kong AI Agent Challenge 2026.</sub></p>
 
 When a good teacher explains, hand and voice move together: the picture grows line by line, and each line arrives with the words that need it. Language models have learned the words. What they show is still prose, or a picture that is finished before one can ask about it.
 
-**Quandot** is a teacher on an endless whiteboard. You ask by voice, keyboard or pen. A large language model, used off the shelf and without further training, answers by speaking and drawing together, while a camera leads the eye. You can interrupt at any point, ask why, point at a part, or solve something yourself on the same board.
+**Naran** is a teacher on an endless whiteboard. You ask by voice, keyboard or pen. A large language model, used off the shelf and without further training, answers by speaking and drawing together, while a camera leads the eye. You can interrupt at any point, ask why, point at a part, or solve something yourself on the same board.
 
-It is a working prototype in development. This page shows what it can do, how it is built and tested, and also what does not work yet. The name comes from *quantum dot*, a crystal of a few nanometers that glows when light falls on it. Until December 2026 the project was called Tahta, the Turkish word for *board*.
+It is a working prototype in development. This page shows what it can do, how it is built and tested, and also what does not work yet. *Naran* is a Mongolian word for the sun. Earlier names of the project were Tahta, the Turkish word for *board*, and Quandot.
 
 <p align="center"><img src="docs/img/inside_phone.gif" width="640" alt="A journey into a phone screen: telephone, pixels, light layer, glowing molecule, iridium atom, nucleus"></p>
 
@@ -58,7 +58,7 @@ Every place in a picture can be entered. The board then shows a new picture that
 
 <p align="center"><sub>Five journeys, each run once, all levels shown, faults included. The sixth is the telephone above. Below each picture stands its intended width.</sub></p>
 
-A teacher that draws the invisible must also say where its drawing is not true. Quandot often does this unasked. In front of the iridium atom of the phone screen it says: “The nucleus behind it all is about 20,000 times narrower than the atom, so any dot you see is far too big.”
+A teacher that draws the invisible must also say where its drawing is not true. Naran often does this unasked. In front of the iridium atom of the phone screen it says: “The nucleus behind it all is about 20,000 times narrower than the atom, so any dot you see is far too big.”
 
 ### Experiments that are computed
 
@@ -89,7 +89,7 @@ The pen belongs to both. What you write or draw is taken apart on your own devic
 
 ### Memory, 3D models, videos and documents
 
-After a lesson Quandot keeps a short card: what this person knows, likes, got wrong and plans to do. The learner, and for children the parents, can read, correct and delete everything. “Question 18 that we could not solve last night” opens that question at its place. On the same board stand 117 three-dimensional models that can be turned, cut and drawn upon, from the heart to a spacecraft; videos that stop with a question and can be asked where something was said; and documents that are changed by speaking.
+After a lesson Naran keeps a short card: what this person knows, likes, got wrong and plans to do. The learner, and for children the parents, can read, correct and delete everything. “Question 18 that we could not solve last night” opens that question at its place. On the same board stand 117 three-dimensional models that can be turned, cut and drawn upon, from the heart to a spacecraft; videos that stop with a question and can be asked where something was said; and documents that are changed by speaking.
 
 ### The learner chooses the writing
 
@@ -101,7 +101,7 @@ After a lesson Quandot keeps a short card: what this person knows, likes, got wr
 
 <p align="center"><a href="docs/img/parts.jpg"><img src="docs/img/parts.jpg" width="760" alt="A person speaks, writes and points; a language model decides; voice and drawing layer wait for each other and fill the board"></a></p>
 
-<p align="center"><sub>The parts of Quandot, drawn by Quandot itself from a description in words. The yellow box is our own drawing layer. It is not described here.</sub></p>
+<p align="center"><sub>The parts of Naran, drawn by Naran itself from a description in words. The yellow box is our own drawing layer. It is not described here.</sub></p>
 
 - **The language model** (Claude Opus 5.6, used as it is) decides what to say and what to show. A small, quick model is always present and hands over what is hard to the large one.
 - **A program, not a model,** decides which lesson step comes next after a learner’s answer.
@@ -206,7 +206,7 @@ Can such a teacher also teach what is hard to teach? The questions of this part 
 
 **Examination questions.** Fourteen questions at university level, from signals and circuits to thermodynamics and probability, six of them photographs of past examination papers, were solved on the board in 20 solutions. All 94 results that they asked for stood there with the right value.
 
-**A lesson of 29 minutes.** “Explain to me the way from the Schrödinger equation to the hydrogen atom, with its real steps, in depth; let it be a long lesson.” After this single request, made in Turkish, Quandot drew a road with eight stops and taught for 29 minutes on one board. A learner played from a script broke in six times and was answered each time. Four sessions of a language model read the transcript and what was written on the board, but did not see the drawings; they found no false sentence among 229 and no error in 141 calculations. The one that was asked to judge like an examiner gave 8 of 10 points and named gaps.
+**A lesson of 29 minutes.** “Explain to me the way from the Schrödinger equation to the hydrogen atom, with its real steps, in depth; let it be a long lesson.” After this single request, made in Turkish, Naran drew a road with eight stops and taught for 29 minutes on one board. A learner played from a script broke in six times and was answered each time. Four sessions of a language model read the transcript and what was written on the board, but did not see the drawings; they found no false sentence among 229 and no error in 141 calculations. The one that was asked to judge like an examiner gave 8 of 10 points and named gaps.
 
 <table>
   <tr>
@@ -229,7 +229,7 @@ Can such a teacher also teach what is hard to teach? The questions of this part 
 
 ### Goals and results
 
-The paper lists 86 goals: **35 were met, 43 were missed and 8 are open.** This is a selection in which the met goals are overrepresented; the [paper](docs/Adem_Batur_Quandot_Paper.pdf) has the longer list.
+The paper lists 86 goals: **35 were met, 43 were missed and 8 are open.** This is a selection in which the met goals are overrepresented; the [paper](docs/Adem_Batur_Naran_Paper.pdf) has the longer list.
 
 | What was asked for | Goal | Result | |
 |---|---|---|---|
@@ -328,6 +328,6 @@ These parts exist as well. The paper leaves them out, and most of them have not 
 
 ## Pictures and rights
 
-All boards were drawn by Quandot. The idea, the requirements and the decisions are the author’s; much of the program code and the tests were made with the help of AI assistants. Handwriting: *Errorless learning* ([doi.org/10.5061/dryad.h9w0vt4mr](https://doi.org/10.5061/dryad.h9w0vt4mr), CC0) and *SAQR* ([zenodo.org/records/21800019](https://zenodo.org/records/21800019), CC BY 4.0, strokes traced by us from the scanned lines). The heart was built from models of the *Human Reference Atlas* (HuBMAP, CC BY 4.0). No data of learners were collected.
+All boards were drawn by Naran. The idea, the requirements and the decisions are the author’s; much of the program code and the tests were made with the help of AI assistants. Handwriting: *Errorless learning* ([doi.org/10.5061/dryad.h9w0vt4mr](https://doi.org/10.5061/dryad.h9w0vt4mr), CC0) and *SAQR* ([zenodo.org/records/21800019](https://zenodo.org/records/21800019), CC BY 4.0, strokes traced by us from the scanned lines). The heart was built from models of the *Human Reference Atlas* (HuBMAP, CC BY 4.0). No data of learners were collected.
 
 The project is not open source. © 2026 Adem Batur. All rights reserved.
